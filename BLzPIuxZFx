@@ -1,0 +1,22 @@
+```python
+import random
+
+names = ["Alice", "Bob", "Charlie", "David", "Eve"]
+ages = [22, 25, 30, 35, 40]
+
+class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+people = []
+
+for _ in range(10):
+    name = random.choice(names)
+    age = random.choice(ages)
+    person = Person(name, age)
+    people.append(person)
+
+for person in people:
+    print(f"{person.name} is {person.age} years old.")
+```
